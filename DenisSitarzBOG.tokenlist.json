@@ -1,0 +1,34 @@
+{
+  "name": "Denis Sitarz",
+  "logoURI": "ipfs://bafkreicljxj7bzb2wgcvsr2xdf7ijtrcto5xgj6prbkdxtmevzhavzms3u",
+  "keywords": [
+    "audited",
+    "verified",
+    "special tokens"
+  ],
+  "tags": {
+    "Ethereum": {
+      "name": "Ethereum",
+      "description": "Tokens that are fixed to an external asset, e.g. the US dollar"
+    }
+  },
+  "timestamp": "2020-06-12T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0x48BfE21ED894e83b12CE00cbefd5b5d79D92EE6d",
+      "symbol": "BOG",
+      "name": "Denis Sitarz",
+      "decimals": 18,
+      "logoURI": "ipfs://bafkreicljxj7bzb2wgcvsr2xdf7ijtrcto5xgj6prbkdxtmevzhavzms3u",
+      "tags": [
+        "Ethereum"
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
